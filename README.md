@@ -21,7 +21,7 @@
 * **最新官网发布页：** [白月光-最新官网](https://www.sibker.com/register?invite_code=Ol2bXOVR)
 * **我的邀请码：** [https://dub.sh/tZnn3ir](https://dub.sh/tZnn3ir)
 * **行业地位：** **2021 年**开业的**老牌大机场**，早期是普通中转直连，现在接入了 **IEPL 专线**，性价比还可以。机场主也比较豪，节点都是**负载均衡**，**稳定性不错**。
-* **博客评测：** [[二线] 白月光 专线机场](https://travisblog.qzz.io/article/byg-baiyueguang)
+* 🎁 最新优惠码与测速见博客评测：[[二线] 白月光 专线机场](https://travisblog.qzz.io/article/byg-baiyueguang)
 
 ---
 
@@ -45,7 +45,9 @@
 ### 📊 性能实测与分析
 #### 1. 晚高峰测速表现
 
-![测速实测](https://www.duyaoss.com/uploaded/20260110_69613d77123a3.jpg)
+![测速实测](https://www.duyaoss.com/uploaded/20261115_6af9bb37bdeec.jpg)
+
+测速图来源：毒药（2026.11.14 晚测速，联通）
 
 #### 2. 流媒体解锁报告
 
