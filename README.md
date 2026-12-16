@@ -45,9 +45,9 @@
 ### 📊 性能实测与分析
 #### 1. 晚高峰测速表现
 
-![测速实测](https://www.duyaoss.com/uploaded/20261115_6af9bb37bdeec.jpg)
+![测速实测](https://www.duyaoss.com/uploaded/20261002_6abfb3b49bbb2.jpg)
 
-测速图来源：毒药（2026.11.14 晚测速，联通）
+测速图来源：毒药（2026.10.02 晚测速，联通）
 
 #### 2. 流媒体解锁报告
 
