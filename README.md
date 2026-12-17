@@ -45,19 +45,13 @@
 ### 📊 性能实测与分析
 #### 1. 晚高峰测速表现
 
-![测速实测](https://www.duyaoss.com/uploaded/20261002_6abfb3b49bbb2.jpg)
+![测速实测](images/baiyueguang-speed.jpg)
 
 测速图来源：毒药（2026.10.02 晚测速，联通）
 
-#### 2. 流媒体解锁报告
+#### 2. 节点链路分析
 
-流媒体解锁与测速同图，见上；节点现为 IEPL 专线、全部负载均衡，稳定性不错。
-
-#### 3. 节点链路分析
-
-![节点分析](https://www.duyaoss.com/uploaded/20260504_69f8b4fb12a35.png)
-
-注：现在特殊时期机场都开了负载均衡，后端测出来的都不准，没什么参考价值。
+![节点分析](images/baiyueguang-node.jpg)
 
 ---
 
