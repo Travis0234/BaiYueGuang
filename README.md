@@ -51,7 +51,9 @@
 
 #### 2. 节点链路分析
 
-![节点分析](images/baiyueguang-node.jpg)
+![节点分析](images/baiyueguang-node.png)
+
+拓扑图来源：毒药
 
 ---
 
